@@ -1,51 +1,36 @@
-<div align="center">
+<img width="100%" alt="Muhammad Mansur Adam" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:151B3D,100:0D9488&amp;height=190&amp;text=Muhammad%20Mansur%20Adam&amp;fontSize=45&amp;fontColor=ffffff">
 
-# Muhammad Mansur Adam
+**AI Engineering · Full-Stack Development · Data Analytics**
 
-**Full-stack developer shipping AI-powered web apps end-to-end auth, databases, and deployment**
+I build full-stack web applications and explore AI engineering and data analytics. My work spans interfaces, APIs, databases and deployment.
 
-Founder of KerjaGlobal · Informatics Engineering Education @ Universitas Trunojoyo Madura
+Informatics Engineering student at Universitas Trunojoyo Madura. Currently seeking internships in AI Engineering, Full-Stack Software Engineering or Data Analytics.
 
-Actively seeking AI Engineering, Full-Stack Software Engineering, or Data Analytics internships.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-m-adam019/) [![Email](https://img.shields.io/badge/Email-151B3D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadmansuradam2@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mmadam.com/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-m-adam019/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadmansuradam2@gmail.com)
+## Selected projects
 
-</div>
+A selection of work across product engineering, AI and data.
 
----
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**NusantraJobs**](https://github.com/WebDesigner019/NusantraJobs)<br><sub>Product engineering</sub><br>[Live demo](https://nusantrajobs.mrpresident6919.workers.dev) | Job matching for Indonesia with CV parsing, ranked matches and skill-gap insights. | `React` `Supabase` `Cloudflare` |
+| [**UTM-TV**](https://github.com/WebDesigner019/UTM-TV)<br><sub>Product engineering</sub> | A campus coverage request system with email validation and admin tracking. | `Next.js` `Prisma` `MySQL` |
+| [**CodeAlpha Tandem**](https://github.com/WebDesigner019/CodeAlpha_Tandem)<br><sub>Product engineering</sub> | A collaborative workspace with invitations, boards, comments and live updates. | `Express` `SQLite` |
+| [**SentimentLab**](https://github.com/WebDesigner019/sentimentlab-indonesian-lms-reviews)<br><sub>AI, data and backend</sub> | Three-class sentiment analysis of Indonesian university app reviews. | `Python` `Linear SVM` `Streamlit` |
+| [**AutoApply.AI**](https://github.com/WebDesigner019/AutoApply.AI)<br><sub>AI, data and backend</sub> | Tailored resumes and cover letters with an application-tracking dashboard. | `React` `MongoDB` `OpenAI` |
+| [**Shelfwise Catalog API**](https://github.com/WebDesigner019/Shelfwise-Catalog-API)<br><sub>AI, data and backend</sub> | A catalog API with search, pagination, aggregation and validation. | `TypeScript` `Express` `MongoDB` |
 
-### 🛠️ Tech Stack
+## Toolbox
 
-| Area | Stack |
-|---|---|
-| Languages | `TypeScript`, `JavaScript`, `Python`, `SQL` |
-| Frontend | `React`, `Next.js`, `TanStack Start/Router`, `Vite`, `Tailwind CSS`, `shadcn/Radix UI` |
-| Backend | `Node.js`, `Prisma`, `JWT auth`, `Nodemailer` |
-| Database & Auth | `MySQL`, `PostgreSQL`, `Supabase Auth` |
-| Cloud & Deployment | `Cloudflare Workers`, `Azure`, `Docker` |
-| AI / ML | `OpenAI API`, `HuggingFace`, `LLM tooling` |
+**Languages**
 
-### 📌 Featured Projects
+![Python](https://img.shields.io/badge/Python-243B53?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-243B53?style=for-the-badge&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-243B53?style=for-the-badge&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-243B53?style=for-the-badge)
 
-**[NusantaraJobs](https://github.com/WebDesigner019/NusantraJobs)** — Job-matching and upskilling MVP for the Indonesian job market. Seekers upload a CV (parsed client-side via `pdfjs-dist`) and get ranked job matches with a transparent skill-gap breakdown, backed by real Supabase auth/Postgres and deployed live on Cloudflare Workers.
-`React 19` `TanStack Start` `TypeScript` `Supabase` `Cloudflare Workers`
-🔗 [Live demo](https://nusantarajobs.mrpresident6919.workers.dev)
+**Web and backend**
 
-**[UTM-TV](https://github.com/WebDesigner019/UTM-TV)** — Full-stack submission and tracking system for campus broadcast coverage requests at UTM. Public submission with campus-email validation and auto-generated reference numbers, plus an authenticated admin dashboard with status history, file uploads, and email notifications.
-`Next.js 14` `Prisma` `MySQL` `JWT` `Docker`
+![React](https://img.shields.io/badge/React-243B53?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-243B53?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-243B53?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-243B53?style=for-the-badge&logo=express&logoColor=white)
 
-**[AutoApply.AI](https://github.com/WebDesigner019/AutoApply.AI)** — AI career assistant that tailors resumes and cover letters against a job description with an application-tracking dashboard.
-`React` `Node.js` `Express` `MongoDB` `OpenAI API`
+**Data and AI**
 
-**[dubai-property-hub](https://github.com/WebDesigner019/dubai-property-hub)** — Real estate listing/lead platform built for the Dubai market.
-
-**[FlowTask-AI](https://github.com/WebDesigner019/FlowTask-AI)** — AI-assisted task/workflow automation tool.
-
-**[studymate-ai](https://github.com/WebDesigner019/studymate-ai)** — AI study assistant for students.
-
-### 🏆 Hackathons & Competitions
-
-- **scamshield-hackathon** — fraud/scam detection tool built for a hackathon
-- **MyAI_Future-Hackathon** — AI hackathon submission
-
+![Pandas](https://img.shields.io/badge/Pandas-243B53?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-243B53?style=for-the-badge&logo=scikitlearn&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-243B53?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-243B53?style=for-the-badge&logo=mongodb&logoColor=white)
