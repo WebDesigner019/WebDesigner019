@@ -3,10 +3,13 @@
 # Muhammad Mansur Adam
 
 **Full-stack developer shipping AI-powered web apps end-to-end auth, databases, and deployment**
+
 Founder of KerjaGlobal · Informatics Engineering Education @ Universitas Trunojoyo Madura
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#)
+Actively seeking AI Engineering, Full-Stack Software Engineering, or Data Analytics internships.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-m-adam019/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadmansuradam2@gmail.com)
 
 </div>
 
@@ -46,11 +49,3 @@ Founder of KerjaGlobal · Informatics Engineering Education @ Universitas Trunoj
 - **scamshield-hackathon** — fraud/scam detection tool built for a hackathon
 - **MyAI_Future-Hackathon** — AI hackathon submission
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=WebDesigner019&show_icons=true&theme=transparent&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=WebDesigner019&layout=compact&theme=transparent&hide_border=true)
-
-</div>
